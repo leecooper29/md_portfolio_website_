@@ -4,7 +4,7 @@
   background: rgba(255, 255, 255, 0.85);
   margin: 1rem;
   padding: 1rem;
-  border: 1px solid grey;
+  border: 2px solid black;
   box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.43);
   -webkit-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.43);
   -moz-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.43);
@@ -48,6 +48,7 @@ article p {
 .about-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  justify-content: center;
 }
 
 h5 {

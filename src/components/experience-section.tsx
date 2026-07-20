@@ -22,6 +22,6 @@ export function ExperienceSection({ experiences }: ExperienceSectionProps) {
           <p>* {exp.description}</p>
         </div>
       ))}
-    </div>
+    </div>    
   );
 }

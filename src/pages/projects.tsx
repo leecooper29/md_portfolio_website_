@@ -15,6 +15,7 @@ function ProjectsPage() {
               <ProjectCard key={index} project={project} />
             ))}
           </section>
+          <section className="socials"></section>
         </div>
       </div>
     </>

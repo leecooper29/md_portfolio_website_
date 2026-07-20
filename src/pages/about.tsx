@@ -5,6 +5,7 @@ import Header from "./header";
 
 function AboutPage() {
   const [view, setView] = useState<"languages" | "frameworks">("languages");
+  const [] = useState();
 
   const languagesData = useMemo(
     () => [
@@ -20,7 +21,6 @@ function AboutPage() {
   const frameworksData = useMemo(
     () => [
       { label: "React", percent: 75, timeUsed: "1 yr" },
-      { label: "Angular", percent: 20, timeUsed: "6 mo" },
       { label: "Node.js", percent: 65, timeUsed: "6 mo" },
       { label: "Flask", percent: 40, timeUsed: "3 mo" },
       { label: "Django", percent: 35, timeUsed: "3 mo" },
@@ -34,29 +34,31 @@ function AboutPage() {
   //   ]
   // )
 
-  // const interests = useMemo(
-  //   () => [
-  //     {
-  //       interest: "Skateboarding",
-  //       description:
-  //         "Focusing on transition skating and learning new tricks like kickflips.",
-  //     },
-  //     {
-  //       interest: "Photography",
-  //       description: "Street photography and capturing dynamic action shots.",
-  //     },
-  //     {
-  //       interest: "Reading",
-  //       description:
-  //         "I like to read in my free time at the library when I'm not in classes.",
-  //     },
-  //     {
-  //       interest: "Golfing",
-  //       description: "Enjoy a game of golf on the weekends after work.",
-  //     },
-  //   ],
-  //   []
-  // );
+  const interests = useMemo(
+    () => [
+      {
+        interest: "Skateboarding",
+        description:
+          "Focusing on transition skating and learning new tricks like kickflips.",
+      },
+      {
+        interest: "Photography",
+        description: "Street photography and capturing dynamic action shots.",
+      },
+      {
+        interest: "Reading",
+        description:
+          "I like to read in my free time at the library when I'm not in classes.",
+      },
+      {
+        interest: "Golfing",
+        description: "Enjoy a game of golf on the weekends after work.",
+      },
+    ],
+    []
+  );
+
+  // const profileImg = "placeholder.png"
 
   return (
     <>
@@ -76,13 +78,16 @@ function AboutPage() {
               Proficient in React, JavaScript (ES6+), HTML5, and CSS3, I’ve
               built dynamic UIs and single-page applications using modern
               practices like React Hooks. Currently, I’m expanding into back-end
-              development by building RESTful APIs with Node.js, Express.js, and
-              MongoDB, with the goal of becoming a full-stack developer. I’m
+              development by building RESTful APIs with Node.js,and fastapi, with the goal of becoming a full-stack developer. I’m
               eager to solve challenging problems, build impactful applications,
-              and eventually contribute to large-scale projects in big tech.
+              and eventually contribute to large-scale projects in big tech. 
+              <br></br>
+              One of the most important skils that I have learned throughout my journey in computer science
+              has been increasing my ability to stay consistent over time.
+              {/* I have many hobbies outside of college including skateboarding which has taught me many lessons
+              that can be applied to almost every part of my life. */}
             </p>
           </article>
-          <div></div>
         </div>
         <div className="">
           {/* Skills Section */}
@@ -110,7 +115,6 @@ function AboutPage() {
               )}
             </div>
           </div>
-          {/* Interests Section (Simplified) */}
           {/* <div className="about-me interests-card">
             <h5>Diciplinary Interests</h5>
             <ul className="interest-list">

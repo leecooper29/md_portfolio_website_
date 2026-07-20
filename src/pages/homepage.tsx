@@ -21,6 +21,7 @@ function HomePage() {
       honors: "Honors student with a 3.35 gpa",
     },
   ];
+
   return (
     <>
       <Header />
@@ -30,6 +31,7 @@ function HomePage() {
             <HeroSection title="Hi I'm Lee Cooper, software engineer." />
             <ExperienceSection
               experiences={[
+              
                 {
                   company: "Landscape Company",
                   period: "2023 - 2024",
@@ -44,6 +46,13 @@ function HomePage() {
                     // bullet point
                     "Working for an electric lawn care business involves operating quiet, battery-powered equipment to maintain clients' yards. The job is physically active and often takes place outdoors, providing a greener and more peaceful alternative to traditional gas-powered landscaping.",
                 },
+                {
+                  company: "J and M Construction",
+                  period: "2020 - 2021",
+                  description:
+                    // bullet point
+                    "Worked as a construction worker for a local construction company. I had to do various tasks such as demolition, framing, and general labor. I also had to make sure that the job site was clean and safe for everyone.",
+                }
               ]}
             />
           </div>
